@@ -30,3 +30,11 @@ both safety and the importance of professional standards in risk management.
 
 ### Advisor
 - Gül TOKDEMİR
+
+## Contents
+- [Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-VRKitchen-Risk-Management-Platform-for-Gastronomy-Practitioners/wiki/Project-Work-Plan)
+- [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-VRKitchen-Risk-Management-Platform-for-Gastronomy-Practitioners/wiki/Literature-Review)
+- [Software Requirements Specification](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-VRKitchen-Risk-Management-Platform-for-Gastronomy-Practitioners/wiki/Software-Requirements-Specification)
+- [Project Web Page](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-VRKitchen-Risk-Management-Platform-for-Gastronomy-Practitioners/wiki/Project-Web-Page)
+- [Software Design Description](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-VRKitchen-Risk-Management-Platform-for-Gastronomy-Practitioners/wiki/Software-Design-Description)
+
