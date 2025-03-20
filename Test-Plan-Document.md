@@ -8,15 +8,15 @@
 | 1.0 | First Version | April 15, 2025 |
 
 
-## Overview
+## 1.2 Overview
 
 This is the verification and validation test plan for the VRKitchen project. The system will be able to simulate the environment through the use of Virtual Reality (VR) technology, where users are able to learn how to manage ingredients, schedule kitchen operations, and react to various safety hazards with real-time AI-based feedback.
 
-## Scope
+## 1.3 Scope
 
 This document encapsulates the test plan, design specifications, and test cases for critical components of the VRKitchen platform. It covers interface interactions, cooking task execution, response to hazards, and AI-driven instruction checking.
 
-## Terminology
+## 1.4 Terminology
 
 | **Acronym** | **Definition** |
 | --- | --- |
@@ -28,23 +28,23 @@ This document encapsulates the test plan, design specifications, and test cases 
 
 #
 
-# FEATURES TO BE TESTED
+# 2. FEATURES TO BE TESTED
 
 A brief description of the main features to be tested is given in this section. A test design specification for every significant feature is appended at the end of the test plan document.
 
-## AI Guidance & Speech Interaction (AI)
+## 2.1 AI Guidance & Speech Interaction (AI)
 
 This feature tests whether the AI system provides accurate, context-dependent instructions during cooking and in response to hazards. This includes testing of recipe step-by-step instructions, risk response instructions (e.g., fire control, allergen alerts), and general user inquiries via speech-to-text and text-to-speech. The tests ensure that the RAG-enabled system answers appropriately based on the user's actions and voice input — for instance, reading out the next recipe step when the user asks for a next step, detecting hazards, or warning against unsafe actions.
 
-## Graphical User Interface (GUI)
+## 2.2 Graphical User Interface (GUI)
 
 Includes testing VR scene objects built using Unity, for example, interactions with environments, scenes in a virtual kitchen, and interactions with objects such as opening cabinets, operating stoves, or placing/removing assets (e.g., pans, ingredients). This would allow having the VR user interface embedded directly within the immersive experience.
 
-## Risk Management Scenarios (RM)
+## 2.3 Risk Management Scenarios (RM)
 
 Simulations are designed to test kitchen risk scenarios including fire incidents, liquid spills, and cross-contamination. This feature provides for the realistic triggering of hazards while users are guided toward the recognition of appropriate responses from RAG to hazards within the simulation.
 
-# FEATURES NOT TO BE TESTED
+# 3. FEATURES NOT TO BE TESTED
 
 - **Multiplayer Interactions**
 
@@ -58,47 +58,47 @@ Reason: The RAG system's knowledge base is managed externally through AWS servic
 
 Reason: VRKitchen is optimized and tested exclusively for the Meta Quest 3 headset. Compatibility with other platforms (e.g., desktop VR or mobile emulation) is not part of the current deliverables and would require additional adaptation and testing in separate environments.
 
-# ITEM PASS/FAIL CRITERIA
+# 4.  ITEM PASS/FAIL CRITERIA
 
 The considered result is that a test case has passed as far as all of its expected results are concerned. If one expected effect does not occur and/or an error or exception occurs during its evaluation, the test case is considered to have failed.
 
-## Exit Criteria
+## 4.1 Exit Criteria
 
 - 100% of the test cases are executed
 - 95% of all test cases passed
 - All High and Medium priority test cases passed
 - No unresolved critical or major bugs remain
 
-# REFERENCES
+# 5. REFERENCES
 
 1. TeamID_202319_SRS_Document
 2. TeamID_202319_SDD_Document
 
-# TEST DESIGN SPECIFICATIONS
+# 6. TEST DESIGN SPECIFICATIONS
 
-## AI Guidance & Speech Interaction (AI)
+## 6.1 AI Guidance & Speech Interaction (AI)
 
-### Subfeatures to be tested
+### 6.1.1 Subfeatures to be tested
 
-#### Recipe Guidance (AI.REC)
+#### 6.1.1.1 Recipe Guidance (AI.REC)
 
 Step-by-step instruction delivery using various methods including speech-to-text and RAG.
 
 It includes verifying AI responses to commands such as 'next step', 'repeat', or 'skip step'.
 
-#### Hazard Response (AI.HAZ)
+#### 6.1.1.2 Hazard Response (AI.HAZ)
 
 Real-time alerts and instructions for hazards like fire or cross-contamination.
 
 The system should deliver real-time verbal alerts and actionable instructions to help the user address the hazard safely.
 
-#### General Query Handling (AI.QUE)
+#### 6.1.1.3 General Query Handling (AI.QUE)
 
 Responding to user-initiated questions or requests for help.
 
 The system should interpret the question and provide accurate, helpful responses using the RAG-based knowledge base.
 
-### Test Cases
+### 6.1.2 Test Cases
 
 | **TC ID** | **Requirements** | **Priority** | **Scenario Description** |
 | --- | --- | --- | --- |
@@ -121,27 +121,27 @@ The system should interpret the question and provide accurate, helpful responses
 
 ##
 
-## Graphical User Interface (GUI)
+## 6.2 Graphical User Interface (GUI)
 
-### Subfeatures to be tested
+### 6.2.1 Subfeatures to be tested
 
-#### Scene Navigation (GUI.SCN)
+#### 6.2.1.1 Scene Navigation (GUI.SCN)
 
 Covers the ability of the user to freely move around different areas in the virtual kitchen environment.
 
 Includes teleporting or walking between zones, triggering new views or areas, and ensuring environment boundaries are respected.
 
-#### Object Interaction (GUI.OBJ)
+#### 6.2.1.2 Object Interaction (GUI.OBJ)
 
 Validates the user’s ability to interact with various objects like stoves, cabinets, pans, and utensils in the Unity-based VR scene.
 
 Includes grabbing, placing, activating, or combining items using VR controllers or hand tracking.
 
-#### Kitchen Task Mechanics (GUI.TSK)
+#### 6.2.1.3 Kitchen Task Mechanics (GUI.TSK)
 
 Covers the interaction logic for core cooking-related tasks such as slicing ingredients, placing items in cooking appliances (e.g., ovens, pans), and monitoring cooking states. This includes testing responsiveness during slicing, realistic object behavior when dropped into pots or onto counters, and visual or auditory cues indicating cooking progress or completion.
 
-### Test Cases
+### 6.2.2 Test Cases
 
 | **TC ID** | **Requirements** | **Priority** | **Scenario Description** |
 | --- | --- | --- | --- |
@@ -163,19 +163,19 @@ Covers the interaction logic for core cooking-related tasks such as slicing ingr
 
 ##
 
-## Risk Management Scenarios (RM)
+## 6.3 Risk Management Scenarios (RM)
 
-### Subfeatures to be tested
+### 6.3.1 Subfeatures to be tested
 
-#### Fire Hazards (RM.FIRE)
+#### 6.3.1.1 Fire Hazards (RM.FIRE)
 
 Simulates kitchen fire events (e.g., pan fire, oven flare-up) and tests whether the system alerts the user and provides appropriate instructions for fire response. This includes locating a fire extinguisher, using it properly, and receiving real-time AI feedback.
 
-#### Object Interaction (GUI.OBJ)
+#### 6.3.1.2 Object Interaction (GUI.OBJ)
 
 Simulates scenarios where raw and cooked foods are handled improperly (e.g., using the same knife or cutting board) and evaluates whether the system detects the violation, provides warnings, and guides users through proper safety practices.
 
-### Test Cases
+### 6.3.2 Test Cases
 
 | **TC ID** | **Requirements** | **Priority** | **Scenario Description** |
 | --- | --- | --- | --- |
@@ -188,9 +188,9 @@ Simulates scenarios where raw and cooked foods are handled improperly (e.g., usi
 | RM.CONT.01 | 3.2.2.2, 3.2.2.3, 3.2.2.4 | H   | User uses the wrong surface for raw chicken and vegetables.<br><br>System detects risk and triggers a contamination warning through AI. |
 | RM.CONT.02 | 3.2.2.2, 3.2.2.3, 3.2.2.4 | L   | System highlights safe vs. unsafe ingredient zones when the user attempts to mix raw and cooked items. |
 
-# Detailed Test Cases
+# 7. DETAILED TEST CASES
 
-## **AI.REC.01** 
+## 7.1 **AI.REC.01** 
 
    
 
@@ -206,7 +206,7 @@ Simulates scenarios where raw and cooked foods are handled improperly (e.g., usi
 |  |              \[V01\] AI reads out or writes the next recipe step on the screen correctly. |
 | **Cleanup** | Continue to the next recipe step. |
 
-## **AI.REC.02**
+## 7.2 **AI.REC.02**
 
    
 
@@ -222,7 +222,7 @@ Simulates scenarios where raw and cooked foods are handled improperly (e.g., usi
 |  |              \[V01\] AI repeats the last given instruction. |
 | **Cleanup** | Proceed with the current recipe step. |
 
-## **AI.REC.03**
+## 7.3 **AI.REC.03**
 
    
 
@@ -240,7 +240,7 @@ Simulates scenarios where raw and cooked foods are handled improperly (e.g., usi
 
 ## 
 
-## **AI.REC.04** 
+## 7.4 **AI.REC.04** 
 
    
 
@@ -258,7 +258,7 @@ Simulates scenarios where raw and cooked foods are handled improperly (e.g., usi
 
 ## 
 
- ## **AI.REC.05** 
+ ## 7.5 **AI.REC.05** 
 
    
 
@@ -278,7 +278,7 @@ Simulates scenarios where raw and cooked foods are handled improperly (e.g., usi
 
 ## 
 
-## **AI.HAZ.01** 
+## 7.6 **AI.HAZ.01** 
 
    
 
@@ -296,7 +296,7 @@ Simulates scenarios where raw and cooked foods are handled improperly (e.g., usi
 
 ## 
 
-## **AI.HAZ.02** 
+## 7.7 **AI.HAZ.02** 
 
 | TC\_ID | AI.HAZ.02 |
 | :---- | :---- |
@@ -312,7 +312,7 @@ Simulates scenarios where raw and cooked foods are handled improperly (e.g., usi
 
 ## 
 
-## **AI.QUE.01** 
+## 7.8 **AI.QUE.01** 
 
 | TC\_ID | AI.QUE.01 |
 | :---- | :---- |
@@ -328,7 +328,7 @@ Simulates scenarios where raw and cooked foods are handled improperly (e.g., usi
 
 ## 
 
-## **AI.QUE.02** 
+## 7.9 **AI.QUE.02** 
 
 | TC\_ID | AI.QUE.02 |
 | :---- | :---- |
@@ -344,7 +344,7 @@ Simulates scenarios where raw and cooked foods are handled improperly (e.g., usi
 
 ## 
 
- ## **GUI.SCN.01** 
+ ## 7.10 **GUI.SCN.01** 
 
 | TC\_ID | GUI.SCN.01 |
 | :---- | :---- |
@@ -360,7 +360,7 @@ Simulates scenarios where raw and cooked foods are handled improperly (e.g., usi
 
 ## 
 
-## **GUI.SCN.02** 
+## 7.11 **GUI.SCN.02** 
 
 | TC\_ID | GUI.SCN.02 |
 | :---- | :---- |
@@ -376,7 +376,7 @@ Simulates scenarios where raw and cooked foods are handled improperly (e.g., usi
 
 ## 
 
-## **GUI.OBJ.01**
+## 7.12 **GUI.OBJ.01**
 
 | TC\_ID | GUI.OBJ.01 |
 | :---- | :---- |
@@ -392,7 +392,7 @@ Simulates scenarios where raw and cooked foods are handled improperly (e.g., usi
 |  |              \[V01\] All actions trigger animations and object behavior. |
 | **Cleanup** | Return pan to original position. |
 
- ## **GUI.OBJ.02** 
+ ## 7.13 **GUI.OBJ.02** 
 
 | TC\_ID | GUI.OBJ.02 |
 | :---- | :---- |
@@ -409,7 +409,7 @@ Simulates scenarios where raw and cooked foods are handled improperly (e.g., usi
 
 ## 
 
-  ## **GUI.OBJ.03** 
+  ## 7.14 **GUI.OBJ.03** 
 
 | TC\_ID | GUI.OBJ.03 |
 | :---- | :---- |
@@ -425,7 +425,7 @@ Simulates scenarios where raw and cooked foods are handled improperly (e.g., usi
 |  |              \[V01\] All actions visually and physically function correctly. |
 | **Cleanup** | Reset sliced ingredients. |
 
-## **GUI.TSK.01** 
+## 7.15 **GUI.TSK.01** 
 
 | TC\_ID | GUI.TSK.01 |
 | :---- | :---- |
@@ -441,7 +441,7 @@ Simulates scenarios where raw and cooked foods are handled improperly (e.g., usi
 
 ## 
 
- ## **GUI.TSK.02** 
+ ## 7.16 **GUI.TSK.02** 
 
 | TC\_ID | GUI.TSK.02 |
 | :---- | :---- |
@@ -457,7 +457,7 @@ Simulates scenarios where raw and cooked foods are handled improperly (e.g., usi
 
 ## 
 
-## **GUI.TSK.03**
+## 7.17 **GUI.TSK.03**
 
 | TC\_ID | GUI.TSK.03 |
 | :---- | :---- |
@@ -473,7 +473,7 @@ Simulates scenarios where raw and cooked foods are handled improperly (e.g., usi
 
 ## 
 
- ## **GUI.TSK.04** 
+ ## 7.18 **GUI.TSK.04** 
 
 | TC\_ID | GUI.TSK.04 |
 | :---- | :---- |
@@ -489,7 +489,7 @@ Simulates scenarios where raw and cooked foods are handled improperly (e.g., usi
 
 ## 
 
- ## **RM.FIRE.01**
+ ## 7.19 **RM.FIRE.01**
 
 | TC\_ID | RM.FIRE.01 |
 | :---- | :---- |
@@ -506,7 +506,7 @@ Simulates scenarios where raw and cooked foods are handled improperly (e.g., usi
 
 ## 
 
- ## **RM.FIRE.02** 
+ ## 7.20 **RM.FIRE.02** 
 
 | TC\_ID | RM.FIRE.02 |
 | :---- | :---- |
@@ -522,7 +522,7 @@ Simulates scenarios where raw and cooked foods are handled improperly (e.g., usi
 
 ## 
 
-## **RM.FIRE.03**
+## 7.21 **RM.FIRE.03**
 
 | TC\_ID | RM.FIRE.03 |
 | :---- | :---- |
@@ -538,7 +538,7 @@ Simulates scenarios where raw and cooked foods are handled improperly (e.g., usi
 
 ## 
 
- ## **RM.CONT.01** 
+ ## 7.22 **RM.CONT.01** 
 
 | TC\_ID | RM.CONT.01 |
 | :---- | :---- |
@@ -554,7 +554,7 @@ Simulates scenarios where raw and cooked foods are handled improperly (e.g., usi
 
 ## 
 
-## **RM.CONT.02** 
+## 7.23 **RM.CONT.02** 
 
 | TC\_ID | RM.CONT.02 |
 | :---- | :---- |
