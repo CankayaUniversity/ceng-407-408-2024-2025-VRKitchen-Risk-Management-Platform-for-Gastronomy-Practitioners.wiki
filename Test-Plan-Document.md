@@ -1,7 +1,7 @@
 
-## INTRODUCTION
+# 1. INTRODUCTION
 
-## Version Control
+## 1.1 Version Control
 
 | **Version No** | **Description of Changes** | **Date** |
 | --- | --- | --- |
