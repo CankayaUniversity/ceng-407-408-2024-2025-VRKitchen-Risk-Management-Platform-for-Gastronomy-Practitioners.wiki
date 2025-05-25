@@ -32,10 +32,17 @@ both safety and the importance of professional standards in risk management.
 - Gül TOKDEMİR
 
 ## Contents
-- [Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-VRKitchen-Risk-Management-Platform-for-Gastronomy-Practitioners/wiki/Project-Work-Plan)
+- [Project Work Plan 407](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-VRKitchen-Risk-Management-Platform-for-Gastronomy-Practitioners/wiki/Project-Work-Plan)
 - [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-VRKitchen-Risk-Management-Platform-for-Gastronomy-Practitioners/wiki/Literature-Review)
 - [Software Requirements Specification](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-VRKitchen-Risk-Management-Platform-for-Gastronomy-Practitioners/wiki/Software-Requirements-Specification)
 - [Project Web Page](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-VRKitchen-Risk-Management-Platform-for-Gastronomy-Practitioners/wiki/Project-Web-Page)
 - [Software Design Description](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-VRKitchen-Risk-Management-Platform-for-Gastronomy-Practitioners/wiki/Software-Design-Description)
 - [Project Report](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-VRKitchen-Risk-Management-Platform-for-Gastronomy-Practitioners/wiki/Project-Report)
-
+- [Project Work Plan 408](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-VRKitchen-Risk-Management-Platform-for-Gastronomy-Practitioners/wiki/Work-Plan-CENG-408)
+- [Test Plan Document](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-VRKitchen-Risk-Management-Platform-for-Gastronomy-Practitioners/wiki/Test-Plan-Document)
+- [Test Plan Results](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-VRKitchen-Risk-Management-Platform-for-Gastronomy-Practitioners/wiki/Test--Plan-Results)
+- [User Manual](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-VRKitchen-Risk-Management-Platform-for-Gastronomy-Practitioners/wiki/User-Manual)
+- [Project Report 408](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-VRKitchen-Risk-Management-Platform-for-Gastronomy-Practitioners/wiki/Project-Report-408)
+- [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-VRKitchen-Risk-Management-Platform-for-Gastronomy-Practitioners/wiki/Project-Poster)
+- [Project Demo](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-VRKitchen-Risk-Management-Platform-for-Gastronomy-Practitioners/wiki/Project-Demo)
+- [Project Presentation](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-VRKitchen-Risk-Management-Platform-for-Gastronomy-Practitioners/wiki/Project-Presentation)
